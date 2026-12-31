@@ -1,0 +1,15 @@
+{
+  "name": "Audi RS5 Sportback 2018 · Sonoma Green — de vânzare",
+  "short_name": "RS5 2018",
+  "description": "Audi RS5 Sportback 2018, 2.9 TFSI V6 Twin Turbo, 450 CP, 45.000 km, Verde RS, pachet carbon, full PPF. Dumbrăveni, Suceava.",
+  "lang": "ro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050708",
+  "theme_color": "#050708",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
